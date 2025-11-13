@@ -1,0 +1,54 @@
+
+.logo{
+    display: flex;
+    gap: 40px;
+    background-color: rgb(19, 19, 39);
+    color: rgb(133, 120, 120);
+}
+.logo:hover{
+    color: white;
+}
+.logo ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.search_bar{
+    margin-top: 10px;
+}
+.text1{
+    background-color: rgb(19, 19, 39);
+    color: white;
+}
+.text2{
+    background-color: rgb(19, 19, 39);
+    color: rgb(133, 120, 120);
+}
+.head{
+    display: flex;
+    gap: 15px;
+    border-radius: 10px;
+}
+.head icons{
+    border-radius: 10px;
+}
+.bg{
+    background-color: rgb(19, 19, 39);
+}
+.main1 ul{
+    display: flex;
+    gap: 70px;
+    color: rgb(133, 120, 120);
+    list-style: none;
+}
+.main1 ul:hover{
+    color: white;
+}
+.text3{
+    color: rgb(199, 180, 180);
+}
+.movie{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    gap: 20px;
+}
